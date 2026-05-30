@@ -1,0 +1,42 @@
+# Log Proyek - Pompa Tandon Otomatis ESP8266
+
+Format: `[YYYY-MM-DD HH:MM] [LEVEL] [Pesan/Aksi]`
+
+---
+
+## 2026-05-30
+
+```
+[2026-05-30 15:04] [INFO] Sesi percakapan pertama dimulai. Inisialisasi proyek baru pompa tandon otomatis.
+[2026-05-30 15:11] [INFO] Dokumen fondasi proyek dibuat: 1_PRD.md, 2_Arsitektur.md, 3_Daftar_Belanja.md, 4_Troubleshooting.md, agents.md, status.md.
+[2026-05-30 15:11] [INFO] Konfigurasi PlatformIO (platformio.ini) awal dibuat untuk ESP8266 (nodemcuv2), framework Arduino.
+[2026-05-30 15:12] [INFO] Kompilasi boilerplate kosong berhasil (SUCCESS) dalam 72.92 detik. RAM: 34.2%, Flash: 24.9%.
+[2026-05-30 15:13] [INFO] Dependensi pustaka WebSockets (Links2004/WebSockets@^2.4.1) ditambahkan ke platformio.ini.
+[2026-05-30 15:15] [INFO] Implementasi firmware utama src/main.cpp selesai ditulis.
+[2026-05-30 15:16] [INFO] Kompilasi firmware pertama berhasil (SUCCESS) dalam 10.59 detik. RAM: 39.8%, Flash: 33.2%.
+[2026-05-30 15:16] [WARN] Peringatan deprecasi ditemukan: ICACHE_RAM_ATTR pada fungsi ISR pulseCounter().
+[2026-05-30 15:16] [DEBUG] Perbaikan: ICACHE_RAM_ATTR diganti dengan IRAM_ATTR sesuai standar ESP8266 Arduino terbaru.
+[2026-05-30 15:16] [INFO] Kompilasi verifikasi setelah perbaikan berhasil (SUCCESS) 0 warning. RAM: 39.8%, Flash: 33.2%.
+[2026-05-30 15:19] [INFO] Git tidak ditemukan di sistem (PATH belum terkonfigurasi).
+[2026-05-30 15:21] [INFO] Git for Windows v2.45.1 (64-bit) berhasil diinstal secara silent.
+[2026-05-30 15:22] [INFO] Repositori Git diinisialisasi di root proyek (git init).
+[2026-05-30 15:22] [INFO] File .gitignore dibuat: mengecualikan .pio/, .vscode/, temp/, file OS.
+[2026-05-30 15:23] [INFO] Commit pertama berhasil: hash 5bba2b2. 11 file, 1172 baris kode.
+```
+
+---
+
+## Catatan Pengujian Lapangan (Hari 5 - Belum Dilaksanakan)
+
+```
+[ Template untuk diisi saat pengujian hardware ]
+
+[YYYY-MM-DD HH:MM] [INFO] Flash firmware ke ESP8266 berhasil via USB.
+[YYYY-MM-DD HH:MM] [INFO] ESP8266 boot pertama OK. IP STA: x.x.x.x | IP AP: 192.168.4.1
+[YYYY-MM-DD HH:MM] [INFO] Dashboard Web dapat diakses di browser.
+[YYYY-MM-DD HH:MM] [DEBUG] Sensor YF-S201: membaca x.x L/min saat pompa menyala.
+[YYYY-MM-DD HH:MM] [INFO] Pengujian proteksi Lost Prime: pompa mati setelah 30 detik tanpa aliran. OK.
+[YYYY-MM-DD HH:MM] [INFO] Pengujian proteksi Dry-Running: state COOLDOWN 15 menit aktif. OK.
+[YYYY-MM-DD HH:MM] [INFO] Siklus Pencegahan berhasil: pompa menyala preventif setelah 1 jam idle. OK.
+[YYYY-MM-DD HH:MM] [INFO] OTA Update firmware via /update berhasil diuji.
+```
