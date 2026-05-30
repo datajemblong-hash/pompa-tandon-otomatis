@@ -1,0 +1,15 @@
+# PlatformIO Build & Cache Files
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VSCode Settings
+.vscode/
+
+# Temp folders
+temp/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
